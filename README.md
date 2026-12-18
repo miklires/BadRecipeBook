@@ -29,7 +29,7 @@ An invalid file is preserved as `bad-recipe-book.json.invalid`, then replaced wi
 
 ## Requirements
 
-- Minecraft Java Edition 26.4.1
+- Minecraft Java Edition 26.4
 - Fabric Loader 0.20.1 or newer
 - Fabric API
 - Java 25
